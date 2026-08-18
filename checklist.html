@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Checklist</title>
+
+<link rel="stylesheet" href="css/checklist.css">
+
+</head>
+
+<body>
+
+<header>
+
+<img src="img/logo.png" class="logo">
+
+<h1>Orcamento APOLLO VIDROS</h1>
+
+</header>
+
+<div class="container">
+
+<div class="dados">
+
+<h2>DADOS</h2>
+
+<input type="text" placeholder="Nome completo">
+
+<input type="text" placeholder="Endereco">
+
+
+</div>
+
+<div class="progresso">
+
+    <h3>Progresso da Checklist</h3>
+
+    <div class="barra">
+        <div class="preenchimento" id="barra"></div>
+    </div>
+
+    <p id="textoProgresso">0 de 0 itens concluídos (0%)</p>
+
+</div>
+
+<div id="checklist"></div>
+
+<button id="finalizar">
+
+FINALIZAR
+
+</button>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="js/checklist.js"></script>
+
+</body>
+
+</html>
+
